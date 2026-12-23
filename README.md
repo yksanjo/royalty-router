@@ -1,3 +1,5 @@
+> **Moved:** this now lives in [music-biz-games](https://github.com/yksanjo/music-biz-games) as [`royalty-router/`](https://github.com/yksanjo/music-biz-games/tree/main/royalty-router). Play it at https://yksanjo.github.io/music-biz-games/royalty-router/ History is kept there. This repo is archived.
+
 # Royalty Router
 
 A browser math game about splitting music royalties correctly. Each statement
